@@ -6,7 +6,7 @@
 
 import { definePluginSettings } from "@api/Settings";
 import { OptionType } from "@utils/types";
-import { Button } from "@webpack/common";
+/* import { Button } from "@webpack/common"; */
 
 import { Layout } from "./model";
 import { resetOrder } from "./state";

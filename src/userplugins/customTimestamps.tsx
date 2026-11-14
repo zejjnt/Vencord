@@ -8,7 +8,7 @@ import { definePluginSettings } from "@api/Settings";
 import { Link } from "@components/Link";
 import { Devs } from "@utils/constants";
 import definePlugin, { OptionType } from "@utils/types";
-import { Forms } from "@webpack/common";
+/* import { Forms } from "@webpack/common"; */
 import { moment } from "@webpack/common";
 
 const settings = definePluginSettings({
