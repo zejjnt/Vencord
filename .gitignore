@@ -45,3 +45,6 @@ packages/discord-types/package.json
 package.json
 AGENTS.md
 CONTRIBUTING.md
+.vscode/*
+.vscode*
+.vscode/
